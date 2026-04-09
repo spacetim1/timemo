@@ -33,3 +33,6 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# claude
+.claude/settings.local.json
